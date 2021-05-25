@@ -1,4 +1,4 @@
-# How to build project
+# How to build a project
 
 ## Gradle config
 
